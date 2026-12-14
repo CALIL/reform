@@ -25,10 +25,10 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "cpx2": "^9.1.0",
+    "cpx2": "^9.1.1",
     "npm-run-all2": "^9.1.0",
     "sass": "^1.108.2",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.171.0"
   },
   "overrides": {
     "miniflare": {
