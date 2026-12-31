@@ -34,7 +34,7 @@
     "miniflare": {
       "undici": "^7.29.0"
     },
-    "minimatch": "^11.0.10",
+    "minimatch": "^11.0.31",
     "glob": "^14.0.7"
   }
 }
